@@ -47,11 +47,11 @@ function menghitungBmiGlobal() {
     document.getElementById("result_global").innerHTML = bmi_global.toFixed(2);
 
     if (bmi_global <= 18.4) {
-        document.getElementById("message_global").innerHTML = "BMI kamu underweight"
+        document.getElementById("message_global").innerHTML = "kamu underweight"
     } else if (bmi_global >= 18.5 && bmi_global <= 29.9) {
-        document.getElementById("message_global").innerHTML = "BMI kamu Bagus"
+        document.getElementById("message_global").innerHTML = "kamu Bagus"
     } else {
-        document.getElementById("message_global").innerHTML = "BMI kamu Overweight"
+        document.getElementById("message_global").innerHTML = "kamu Overweight"
     }
 }
 
